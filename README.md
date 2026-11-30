@@ -83,10 +83,10 @@ The maximum risk score is 100%.
 
  💻 How to Run the Project
 
-Step 1: Install Python on your computer.
-Step 2: Download or Clone the repository.
-Step 3: Open the project folder.
-Step 4: Run the Python file.
+ 1: Install Python on your computer.
+ 2: Download or Clone the repository.
+ 3: Open the project folder.
+ 4: Run the Python file.
 
 ```
 python scam_detector.py

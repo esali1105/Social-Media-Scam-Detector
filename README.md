@@ -2,7 +2,7 @@
 
  📌 Project Overview
 
-The **Social Media Scam Detector** is a Python-based application that identifies potentially suspicious messages using predefined scam-related keywords.
+The Social Media Scam Detector is a Python-based application that identifies potentially suspicious messages using predefined scam-related keywords.
 
 It helps users identify possible online scams, banking fraud messages, fake offers, and suspicious links. The application scans the entered message, detects suspicious words, calculates a risk percentage, and displays a warning based on the risk score.
 
@@ -84,19 +84,8 @@ The maximum risk score is 100%.
  💻 How to Run the Project
 
 Step 1: Install Python on your computer.
-
-Step 2: Clone the GitHub repository.
-
-```
-git clone https://github.com/your-username/social-media-scam-detector.git
-```
-
+Step 2: Download or Clone the repository.
 Step 3: Open the project folder.
-
-```
-cd social-media-scam-detector
-```
-
 Step 4: Run the Python file.
 
 ```
